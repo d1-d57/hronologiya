@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Расписание приёма · 21–27 декабря</title>
+<style>
+:root{color-scheme:light;--text:#202b29;--muted:#4a625a;--line:#cbd9d0;--accent:#245d4d}
+*{box-sizing:border-box}
+body{margin:0;background:#f2f5ef;color:var(--text);font:1rem/1.5 system-ui,sans-serif}
+main{width:min(100%,48rem);margin:auto;padding:clamp(1rem,5vw,3rem)}
+h1{font-size:clamp(1.9rem,6vw,2.7rem);line-height:1.12;letter-spacing:-.03em;margin:0}
+header p{margin:.45rem 0 1.5rem;color:var(--muted)}
+.schedule{list-style:none;padding:0;margin:0;border-top:1px solid var(--line)}
+.slot{display:grid;grid-template-columns:6rem minmax(0,1fr) minmax(0,1.7fr);gap:1rem;padding:1rem 0;border-bottom:1px solid var(--line)}
+time{font-size:1.5rem;font-weight:750;color:var(--accent);font-variant-numeric:tabular-nums;line-height:1.25}
+h2,h3{font-size:1rem;margin:0 0 .24rem}
+.slot ul{list-style:none;padding:0;margin:0}
+.slot li+li{margin-top:.25rem}
+.notes{font-size:.92rem;margin-top:1.2rem}
+.notes p{margin:.4rem 0}
+a{color:inherit;text-decoration-color:#739589;text-underline-offset:.14em}
+@media(max-width:34rem){.slot{grid-template-columns:4.55rem minmax(0,1fr);gap:.6rem 1rem}.after{grid-column:2}time{font-size:1.25rem}}
+@media print{body{background:#fff;font-size:10pt}main{padding:0}.slot{break-inside:avoid}}
+</style>
+</head>
+<body>
+<main>
+<header>
+<h1>Расписание приёма</h1>
+<p>21–27 декабря · ежедневно · время московское</p>
+</header>
+<ol class="schedule">
+<li class="slot">
+<time datetime="12:00">12:00</time>
+<div><h2>До еды</h2>Синекод 1,5 мг/мл — <strong>15 мл</strong>.</div>
+<div class="after"><h2>После еды</h2><ul>
+<li>Аквамарис — промыть обе ноздри.</li>
+<li>Затем Ринофлуимуцил — <strong>по 2 впрыскивания</strong> в каждую ноздрю.</li>
+<li>ОКИ 1,6% — <strong>10 мл на 100 мл воды</strong>. Прополоскать и выплюнуть.</li>
+</ul></div>
+</li>
+<li class="slot">
+<time datetime="16:00">16:00</time>
+<div><h2>До еды</h2>Синекод 1,5 мг/мл — <strong>15 мл</strong>.</div>
+<div class="after"><h2>После еды</h2><ul><li>Тантум Верде 0,255 мг/доза (бензидамин) — <strong>4 впрыскивания</strong> в горло.</li></ul></div>
+</li>
+<li class="slot">
+<time datetime="20:00">20:00</time>
+<div><h2>До еды</h2>Синекод 1,5 мг/мл — <strong>15 мл</strong>.</div>
+<div class="after"><h2>После еды</h2><ul><li>ОКИ 1,6% — <strong>10 мл на 100 мл воды</strong>. Прополоскать и выплюнуть.</li></ul></div>
+</li>
+<li class="slot">
+<time datetime="23:30">23:30</time>
+<div><h2>До перекуса</h2>Синекод 1,5 мг/мл — <strong>15 мл</strong>.</div>
+<div class="after"><h2>После перекуса</h2><ul>
+<li>Аквамарис — промыть обе ноздри.</li>
+<li>Затем Ринофлуимуцил — <strong>по 2 впрыскивания</strong> в каждую ноздрю.</li>
+<li>Тантум Верде 0,255 мг/доза (бензидамин) — <strong>4 впрыскивания</strong> в горло.</li>
+</ul></div>
+</li>
+</ol>
+<section class="notes">
+<h2>При температуре выше 38 °C</h2>
+<p>Парацетамол — <strong>500 мг</strong>, до 3 раз в сутки, с интервалом не менее 4 часов. В Терафлю Экстра уже есть парацетамол. Не сочетать Терафлю с отдельным парацетамолом или Ринофлуимуцилом.</p>
+<p>Синекод — только при сухом кашле. Дозы спреев указаны для приведённых форм. Аквамарис — по инструкции к своему флакону.</p>
+</section>
+</main>
+</body>
+</html>
