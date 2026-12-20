@@ -23,9 +23,17 @@ a{color:inherit;text-decoration-color:#739589;text-underline-offset:.14em}
 @media(max-width:34rem){.slot{grid-template-columns:4.55rem minmax(0,1fr);gap:.6rem 1rem}.after{grid-column:2}time{font-size:1.25rem}}
 @media print{body{background:#fff;font-size:10pt}main{padding:0}.slot{break-inside:avoid}}
 </style>
+  <style>
+    .page-nav { display: flex; flex-wrap: wrap; gap: .45rem .65rem; margin: 0 0 1.15rem; }
+    .page-nav a, .page-nav span { border: 1px solid #bfcec7; border-radius: .45rem; color: #205548; padding: .3rem .65rem; }
+    .page-nav a { text-underline-offset: .17em; }
+    .page-nav [aria-current] { background: #e0ede6; border-color: #e0ede6; font-weight: 650; }
+    @media print { .page-nav { display: none; } }
+  </style>
 </head>
 <body>
 <main>
+<nav class="page-nav" aria-label="Страницы"><a href="./">Хронология</a><span aria-current="page">Расписание приёма</span></nav>
 <header>
 <h1>Расписание приёма</h1>
 <p>21–27 декабря · ежедневно · время московское</p>
